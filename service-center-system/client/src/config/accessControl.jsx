@@ -1,0 +1,102 @@
+import {
+  LayoutDashboard,
+  FileText,
+  Users,
+  ClipboardList,
+  Boxes,
+  Wrench,
+  UserSquare,
+  LetterText,
+  User,
+  UserCircle,
+  Clock,
+} from "lucide-react";
+
+const NAV_CONFIG = [
+  {
+    title: "Dashboard",
+    url: "/dashboard",
+    icon: LayoutDashboard,
+    componentPath: "@/pages/dashboard",
+    allowedRoles: ["administrator", "admin","manager"],
+  },
+  {
+    title: "Invoice",
+    url: "/invoice",
+    icon: FileText,
+    componentPath: "@/pages/invoice-page",
+    allowedRoles: ["administrator", "admin","manager"],
+  },
+  {
+    title: "Customer Management",
+    url: "/customer",
+    icon: Users,
+    componentPath: "@/pages/customer-page",
+    allowedRoles: ["administrator","admin","manager"],
+  },
+  {
+    title: "GRN Management",
+    url: "/grn",
+    icon: ClipboardList,
+    componentPath: "@/pages/grn-page",
+    allowedRoles: ["administrator", "admin","manager"],
+  },
+  {
+    title: "Inventory Management",
+    url: "/inventory",
+    icon: Boxes,
+    componentPath: "@/pages/inventory-page",
+    allowedRoles: ["administrator", "admin","manager"],
+  },
+  {
+    title: "Service Management",
+    url: "/service",
+    icon: Wrench,
+    componentPath: "@/pages/service-page",
+    allowedRoles: ["administrator", "admin","manager"],
+  },
+  {
+    title: "Availability Settings",
+    url: "/availability",
+    icon: Clock,
+    componentPath: "@/pages/availability-settings-page",
+    allowedRoles: ["administrator", "admin","manager"],
+  },
+  {
+    title: "Employee Management",
+    url: "/employe",
+    icon: UserSquare,
+    componentPath: "@/pages/employe-page",
+    allowedRoles: ["administrator","admin","manager"],
+  },
+  {
+    title: "Audit Management",
+    url: "/audit",
+    icon: LetterText,
+    componentPath: "@/pages/audit-page",
+    allowedRoles: ["administrator","admin"],
+  },
+  {
+    title: "Appointment Management",
+    url: "/appointment",
+    icon: LetterText,
+    componentPath: "@/pages/appointment-page",
+    allowedRoles: ["administrator", "admin","manager"],
+  },
+  {
+    title: "User Management",
+    url: "/user",
+    icon: User,
+    componentPath: "@/pages/user-page",
+    allowedRoles: ["administrator"], 
+  },
+  {
+    title: "Profile",
+    url: "/profile",
+    icon: UserCircle,
+    componentPath: "@/pages/profile-page",
+    allowedRoles: ["administrator", "admin","manager"],
+  },
+];
+
+export default NAV_CONFIG;
